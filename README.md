@@ -14,7 +14,17 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-wildanun-amien/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wildadadan/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wildanamin60@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=wildanamin60@gmail.com)
+
+<br/>
+
+<sub>
+  <a href="#-about-me">About Me</a> ·
+  <a href="#-featured-projects">Featured Projects</a> ·
+  <a href="#-beyond-github--competitions-fieldwork--impact">Beyond GitHub</a> ·
+  <a href="#%EF%B8%8F-tech-stack--engineering-tools">Tech Stack</a> ·
+  <a href="#-github-statistics">GitHub Stats</a>
+</sub>
 
 </div>
 
@@ -43,9 +53,11 @@ Soil moisture, tilt, and vibration sensing on ESP32 nodes transmitted over LoRa 
 
 ```mermaid
 flowchart LR
-    A[Sensor Nodes<br/>ESP32 + Sensors] -->|LoRa| B[Gateway]
-    B --> C[Alert System]
-    B --> D[Next.js Web Dashboard]
+    A[Sensor Nodes TX<br/>ESP32 + Soil Moisture, Tilt & Vibration] -->|LoRa TX → RX| B[Gateway<br/>ESP32 + LoRa RX]
+    B --> C[Local Alert<br/>Siren / Stack Light]
+    B --> D[Next.js API & Backend]
+    D --> E[Next.js Web Dashboard<br/>Real-time Monitoring & Status]
+    D --> F[Telegram Bot<br/>Early Warning Alerts]
 ```
 
 ---
@@ -72,13 +84,17 @@ Community service deployment in **Desa Battal, Situbondo**, featuring two field-
 
 ```mermaid
 flowchart LR
-    A[SIMAPADI<br/>Field Monitoring] --> C[Desa Battal, Situbondo<br/>Smart Farming]
-    B[SIHAMA<br/>Pest Control] --> C
+    SPS[Solar Power System<br/>Panel Surya + Baterai] --> A
+    SPS --> B
+    A[SIMAPADI<br/>ESP32 + Sensor Lahan & Lingkungan] --> C[Unified Web Dashboard<br/>Next.js + API]
+    B[SIHAMA<br/>ESP32 + Pengusir Burung & Lampu Wereng] --> C
+    C <--> D[(Firebase<br/>Realtime DB & Schedule)]
+    C --> E[Telegram Bot<br/>Status & Notifikasi]
 ```
 
 ---
 
-### 4. 🏎️ [Electric Go-Kart — PLN ICE 2026 (🥉 3rd Place, Speed Race)](https://horizrise.github.io/TITENEV_GOKART/)
+### 4. 🏎️ [Electric Go-Kart — PLN ICE 2026 (🥉 3rd Place, Speed Race)](https://gxtelemetry.vercel.app/)
 `TITEN EV TEAM` · `PMSM` · `Lithium-Ion` · `Liquid Cooling` · `MCU Tuning`
 
 Developed the high-performance electric powertrain featuring a **PMSM** motor, **Lithium-Ion** battery pack, **liquid cooling** system, and **MCU tuning**, complete with an **on-board go-kart display** and a **real-time web monitoring dashboard**.
@@ -110,7 +126,7 @@ Developed the high-performance electric powertrain featuring a **PMSM** motor, *
 | 🏅 **PLN ICE 2026** | Electric Go-Kart (Speed Race) | 🥉 **3rd Place** (PMSM, Li-Ion, Liquid Cooling, MCU Tuning & Telemetry) |
 | ⚡ **KMHE 2026** | Urban Electric Motor Class | **Committee** — Scrutineering Division (Electrical Post); **TITEN EV TEAM** won **Harapan 2** |
 | ⚡ **KMHE 2025** | Urban Electric Motor Class | **Core Team** — **7th Place** |
-| ⚡ **KMHE 2024** | Urban Electric Motor Class | **Support Team** |
+| ⚡ **KMHE 2024** | Urban Electric Motor Class | **Support Team** — **9th Place** |
 | 🌍 **Shell Eco-Marathon 2024** | Urban Electric Motor Class | **Support Team** — **4th Place** |
 | 🌾 **PMM AgroTech Innovation** | Desa Battal, Situbondo | Field deployment of **SIMAPADI** & **SIHAMA** |
 | 🚜 **AgroPUMA** | Smart Agriculture Product | Commercialized & sold **SIHAMA** system to an **SMK** |
@@ -142,15 +158,6 @@ Developed the high-performance electric powertrain featuring a **PMSM** motor, *
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=wildanamin60&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wildanamin60&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
-
----
-
-## 🎯 Current Goals
-
-- Finish and field-test **LADET** (*Landslide Early Detector Tool*) for undergraduate thesis defense
-- Upload and document more hardware, EV, and IoT projects to GitHub
-- Continue advancing electric vehicle systems with **TITEN EV TEAM**
-- Deepen practical engineering in **renewable energy** (solar PV & battery systems)
 
 ---
 
