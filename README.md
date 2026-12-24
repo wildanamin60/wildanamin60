@@ -49,21 +49,28 @@ flowchart LR
 
 ---
 
-### 2. 🌾 AgroPUMA — Smart Agriculture IoT
-`Field Deployment` · `Solar-Powered` · `LoRa` · `LTE Gateway`
+### 2. 🌾 [AgroPUMA — Smart Agriculture IoT](https://github.com/agropuma/agropuma)
+`Project Account` · `Field Deployment` · `Solar-Powered` · `LoRa` · `LTE Gateway`
 
-Community service & field engineering project deploying **three solar-powered IoT agriculture nodes** using LoRa and an LTE gateway in **Desa Battal, Situbondo** to support local farming monitoring.
+Community service & field engineering project deploying **three solar-powered IoT agriculture nodes** using LoRa and an LTE gateway in **Desa Battal, Situbondo** to support local farming monitoring. *(Hosted under the `agropuma` project account).*
 
 ---
 
-### 3. 🏎️ Electric Go-Kart — PLN ICE 2026 (🥉 3rd Place, Speed Race)
+### 3. 🌱 [PMM AgroTech Innovation](https://github.com/pmmagrotechinnovation26/pmmagrotechinnovation)
+`Project Account` · `PMM` · `AgroTech` · `IoT & Innovation`
+
+AgroTech innovation project built and maintained under the `pmmagrotechinnovation26` project account.
+
+---
+
+### 4. 🏎️ Electric Go-Kart — PLN ICE 2026 (🥉 3rd Place, Speed Race)
 `EV Powertrain` · `PMSM` · `24S LiFePO4` · `HTML/JS Simulator`
 
 Designed the electrical and powertrain system (PMSM motor + 24S LiFePO4 battery pack) and built an interactive lap simulator in HTML/JavaScript to model performance.
 
 ---
 
-### 4. 🤖 [Predictive Maintenance ML](https://github.com/wildanamin60/predictive-maintenance-ml)
+### 5. 🤖 [Predictive Maintenance ML](https://github.com/wildanamin60/predictive-maintenance-ml)
 `Machine Learning` · `Random Forest` · `Flask` · `Web Frontend`
 
 End-to-end predictive maintenance classifier using Random Forest, served via a Flask API with a web interface.
@@ -92,8 +99,8 @@ End-to-end predictive maintenance classifier using Random Forest, served via a F
 | Category | Activity / Achievement | Role / Outcome |
 |---|---|---|
 | 🏅 **Competition** | **PLN ICE 2026** — Electric Go-Kart (Speed Race) | 🥉 **3rd Place** (Electrical & Simulator) |
-| 🎓 **National Program** | **PMM (Pertukaran Mahasiswa Merdeka)** | Academic & cross-campus exchange |
-| 🌾 **Community Service** | **AgroPUMA** — Desa Battal, Situbondo | Field deployment of solar LoRa IoT nodes |
+| 🎓 **National Program** | **[PMM AgroTech Innovation](https://github.com/pmmagrotechinnovation26/pmmagrotechinnovation)** | Project & academic exchange |
+| 🌾 **Community Service** | **[AgroPUMA](https://github.com/agropuma/agropuma)** — Desa Battal, Situbondo | Field deployment of solar LoRa IoT nodes |
 | ⚡ **Competition** | **KMHE** — Energy-Efficient Vehicle | Custom BLDC motor controller development |
 
 ---
